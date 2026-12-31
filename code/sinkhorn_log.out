@@ -1,0 +1,4 @@
+eps = 0.1: travel cost 0.04303 after 25 rounds
+eps = 0.01: travel cost 0.00867 after 248 rounds
+eps = 0.001: travel cost 0.00450 after 2478 rounds
+smallest entry of exp(-C/eps) at eps = 0.001: 0.0

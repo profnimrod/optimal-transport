@@ -1,0 +1,7 @@
+three taxis
+  eps = 0.3: cost 12, at least 11.4, bids 3
+two hundred, exact: 1650
+  eps = 50: cost 2647, at least -2262.0, bids 264
+  eps = 5: cost 1752, at least 1177.0, bids 439
+  eps = 0.5: cost 1651, at least 1591.5, bids 1470
+  eps = 0.004: cost 1650, at least 1649.5, bids 5694

@@ -1,0 +1,4 @@
+ 1 steps: mean 3.001  sd 0.500  energy 9.244  exact: True
+ 2 steps: mean 3.001  sd 0.500  energy 9.244  exact: True
+10 steps: mean 3.001  sd 0.500  energy 9.244  exact: True
+squared distance 9.25
